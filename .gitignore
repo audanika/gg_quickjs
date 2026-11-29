@@ -7,6 +7,7 @@
 *.vm.json
 .DS_Store
 .gg/*
+!.gg/gg_rc
 !.gg/gg.json
 .gg/gg-publish.json
 .gg/pnpm_workspace_backup.yaml
