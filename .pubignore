@@ -1,0 +1,25 @@
+# .gitignore
+# https://dart.dev/tools/private-files
+# Created by `dart pub`
+.dart_tool/
+
+!.gg/gg.json
+# https://dart.dev/guides/libraries/private-files
+*.vm.json
+.DS_Store
+.gg/*
+!.gg/gg_rc
+!.gg/gg.json
+.gg/gg-publish.json
+.gg/pnpm_workspace_backup.yaml
+.gg/publish_config.json
+.gg/publish_state.json
+.gg/pubspec_overrides_backup.yaml
+build
+coverage
+node_modules
+
+# dna-readme
+/doc/*/guides/
+/doc/*/templates/
+/scripts/
